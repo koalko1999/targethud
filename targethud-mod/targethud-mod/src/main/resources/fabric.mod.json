@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "targethud",
+	"version": "${version}",
+	"name": "TargetHud",
+	"description": "Визуальный модуль TargetHud: голова цели, ник, здоровье, полоска HP с поглощением, вспышка и частицы при ударе.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.targethud.TargetHudClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
